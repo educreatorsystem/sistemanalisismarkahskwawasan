@@ -47,7 +47,7 @@
         <!-- Sidebar Desktop -->
         <aside class="w-64 bg-slate-900 text-white flex-col hidden md:flex shrink-0 shadow-xl z-20 transition-all duration-300">
             <div class="p-5 border-b border-slate-700 flex items-center gap-3">
-                <img src="https://iili.io/CK95fPn.md.png" alt="Logo Sekolah" class="w-12 h-12 object-contain bg-white rounded-full p-0.5">
+                <img src="https://iili.io/CKbLIQ1.md.png" alt="Logo Sekolah" class="w-12 h-12 object-contain bg-white rounded-full p-0.5">
                 <div>
                     <h1 class="text-xs font-bold text-blue-400 tracking-wider leading-tight uppercase">SK<br>Wawasan</h1>
                     <p class="text-[10px] text-slate-400 mt-1 uppercase">Sistem e-Analisis</p>
@@ -85,7 +85,7 @@
             <!-- Mobile Header -->
             <header class="md:hidden bg-slate-900 text-white p-3 flex justify-between items-center z-20 shadow-md">
                 <div class="flex items-center gap-2">
-                    <img src="https://iili.io/CK95fPn.md.png" alt="Logo Sekolah" class="w-8 h-8 object-contain bg-white rounded-full p-0.5">
+                    <img src="https://iili.io/CKbLIQ1.md.png" alt="Logo Sekolah" class="w-8 h-8 object-contain bg-white rounded-full p-0.5">
                     <h1 class="text-xs font-bold leading-tight uppercase">SK WAWASAN</h1>
                 </div>
                 <select id="mobile-nav" onchange="switchTab(this.value)" class="bg-slate-800 border border-slate-600 text-white text-sm rounded-md focus:ring-blue-500 focus:border-blue-500 block p-2">
@@ -1153,7 +1153,7 @@
                     <div class="slip-page ${index !== senaraiMuridInfo.length - 1 ? 'page-break-after-always' : ''} bg-white p-8 border-b-8 border-gray-100 print:border-none print:p-0">
                         <!-- Header -->
                         <div class="flex items-center justify-center gap-6 mb-6 border-b-2 border-black pb-4">
-                            <img src="https://iili.io/CK95fPn.md.png" alt="Logo Sekolah" class="w-20 h-20 object-contain">
+                            <img src="https://iili.io/CKbLIQ1.md.png" alt="Logo Sekolah" class="w-20 h-20 object-contain">
                             <div class="text-center">
                                 <h1 class="text-lg font-bold uppercase">SEKOLAH KEBANGSAAN WAWASAN</h1>
                                 <h2 class="text-lg font-semibold mt-1">SLIP PENCAPAIAN MURID</h2>
@@ -1290,7 +1290,7 @@
                     <body>
                         ${tajukUtama ? `
                         <div class="flex items-center gap-6 mb-6 border-b-2 border-black pb-4">
-                            <img src="https://iili.io/CK95fPn.md.png" alt="Logo Sekolah" style="width: 80px; height: 80px; object-fit: contain;">
+                            <img src="https://iili.io/CKbLIQ1.md.png" alt="Logo Sekolah" style="width: 80px; height: 80px; object-fit: contain;">
                             <div>
                                 <h1 class="text-xl font-bold uppercase">SEKOLAH KEBANGSAAN WAWASAN</h1>
                                 <h2 class="text-lg font-semibold text-gray-800">${tajukUtama}</h2>
